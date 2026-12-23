@@ -1,0 +1,10 @@
+﻿PANDUAN KONFIGURASI DATABASE HOSTING
+
+1. Buat database dan user MySQL lewat panel hosting, lalu berikan user hak akses ke database.
+2. Isi db-config.example.php dengan host, port, nama database, user, dan password dari panel hosting.
+3. Simpan sebagai db-config.php dan upload di folder yang sama dengan db.php.
+   Jika memungkinkan, letakkan file konfigurasi di luar public_html dan sesuaikan jalur di db.php.
+4. Import database/schema.sql melalui phpMyAdmin bila diperlukan.
+5. Upload isi paket ini ke document root situs. Jangan unggah file db-config.example.php sebagai db-config.php sebelum mengisi nilainya.
+
+Kredensial tidak tersedia di proyek ini; gunakan nilai yang diberikan penyedia hosting.

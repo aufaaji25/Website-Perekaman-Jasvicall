@@ -1,0 +1,8 @@
+﻿<IfModule mod_headers.c>
+  Header always set Cross-Origin-Opener-Policy "same-origin-allow-popups"
+</IfModule>
+
+# Prevent direct downloads of database credentials if db-config.php is placed here.
+<Files "db-config.php">
+  Require all denied
+</Files>
